@@ -157,7 +157,7 @@ gaps:
 
 ### Inner gap
 
-Accepts a [length value](LengthValues.md) defining the size of the gap between adjacent tiling windows.
+Accepts a [[length value|LengthValues]] defining the size of the gap between adjacent tiling windows.
 
 ```yaml
 gaps:
@@ -166,7 +166,7 @@ gaps:
 
 ### Outer gap
 
-Takes a rectangle of [length values](LengthValues.md) (`top`, `bottom`, `left` and `right`) defining the size of the gap between tiling windows and the edge of the screen.
+Takes a rectangle of [[length values|LengthValues]] (`top`, `bottom`, `left` and `right`) defining the size of the gap between tiling windows and the edge of the screen.
 
 If you are using a 3rd party panel or taskbar that does not reserve it's own space (as the windows taskbar does), you may want to increase a value to prevent tiling windows from overlapping it. The default `zebar` config has a height of `40px` at the top of the screen, so the example below uses a `top` gap of `45px` to leave a small margin in addition to the height of the bar.
 
@@ -520,7 +520,7 @@ binding_modes:
 
 Contains a list of keybinding configurations for the default binding mode. Each keybinding configuration contains a list of `commands` to run any of the specified `bindings` are pressed.
 
-`commands` is a list of strings containing the commands to run when the keybinding is activated. When the keybinding is activated, all commands in the list will be run in order, allowing for multiple commands to be run from a single keybinding (e.g. moving a window to a workspace, and then switching to that workspace). For a full command reference, see [Commands](Commands.md).
+`commands` is a list of strings containing the commands to run when the keybinding is activated. When the keybinding is activated, all commands in the list will be run in order, allowing for multiple commands to be run from a single keybinding (e.g. moving a window to a workspace, and then switching to that workspace). For a full command reference, see [[Commands]].
 
 `bindings` is a list of strings containing the key combinations that will activate the keybinding. Each key combination is a string of keys separated by `+`. E.g. `ctrl+shift+t` for `Ctrl + Shift + T`.
 
