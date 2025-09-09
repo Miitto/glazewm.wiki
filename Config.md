@@ -242,7 +242,7 @@ window_effects:
 
 ### Corner style
 
-**NOTE:** Exclusive to windows 11
+> Exclusive to windows 11
 
 Set the corner style for windows. `style` values can be:
 
@@ -504,7 +504,7 @@ binding_modes:
 
 Contains a list of keybinding configurations for the binding mode. For a full keybinding reference, see [Keybindings](#keybindings).
 
-**NOTE**: The binding mode should contain at least one keybinding that exits the binding mode, otherwise you will get stuck in the binding mode.
+> The binding mode should contain at least one keybinding that exits the binding mode, otherwise you will get stuck in the binding mode.
 
 ```yaml
 binding_modes:
