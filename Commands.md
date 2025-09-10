@@ -5,6 +5,7 @@
 
 <!-- TODO: This might get duplicated in the CLI docs, consider linking in future -->
 
+<hr />
 <details>
 <summary>How to read CLI templates</summary>
 A command template is used to show possible arguments, their formats, and which arguments are required vs optional.
@@ -24,6 +25,7 @@ means that you must start with the exact text `adjust-borders`, at least one `--
 Each `--<direction> <length_value>` pair consists of a mandatory direction flag (e.g. `--top`, `--left`, etc.) followed by a mandatory length value (e.g. `10px`, `5%`, etc.). What each of those values can be will be described in the command's documentation.
 
 </details>
+<hr />
 
 Commands in GlazeWM are executed by various items in the config, such as keybindings and startup/shutdown commands. They can also be run manually by passing the `command` (can be shortened to `c`) argument to the GlazeWM binary:
 
