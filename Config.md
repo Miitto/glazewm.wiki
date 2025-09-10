@@ -312,7 +312,7 @@ window_behavior:
       centered: true
 ```
 
-##### Show on top
+##### Floating Show on top
 
 Whether floating windows should be set as always on top. Can cause issues with stacked popups.
 
@@ -336,7 +336,7 @@ window_behavior:
       maximized: false
 ```
 
-##### Show on top
+##### Fullscreen Show on top
 
 Whether fullscreen windows should be set as always on top
 
@@ -608,4 +608,3 @@ keybindings:
   - commands: ["focus --direction down"]
     bindings: ["alt+j", "alt+down"]
 ```
-
