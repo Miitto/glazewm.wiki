@@ -130,7 +130,7 @@ focus --workspace <workspace_name>
 
 Focus the workspace with the specified name. The workspace will be created on the monitor that the target is on if the workspace is not bound to a different monitor.
 
-The workspace name is defined in the config under `workspaces:`, and uses the `name` field (not the `display_name` field).
+The workspace name is defined in the [workspace config](Config#Workspaces), and uses the `name` field (not the `display_name` field).
 
 ### Focus Monitor
 
@@ -148,7 +148,7 @@ Focuses the monitor with the specified number. The monitor number can be found i
 focus --next-active-workspace
 ```
 
-Focuses the next active workspace. This cycles forward through the list of workspaces (as defined in the `woskspaces` config), skipping workspaces that have not been created.
+Focuses the next active workspace. This cycles forward through the list of workspaces (as defined in the [workspace config](Config#Workspaces)), skipping workspaces that have not been created.
 
 ### Focus Previous active workspace
 
@@ -156,7 +156,7 @@ Focuses the next active workspace. This cycles forward through the list of works
 focus --prev-active-workspace
 ```
 
-Focuses the previous active workspace. This cycles backward through the list of workspaces (as defined in the `workspaces` config), skipping workspaces that have not been created.
+Focuses the previous active workspace. This cycles backward through the list of workspaces (as defined in the `workspaces` config)(as defined in the [workspace config](Config#Workspaces)), skipping workspaces that have not been created.
 
 ### Focus Next Workspace
 
@@ -164,7 +164,7 @@ Focuses the previous active workspace. This cycles backward through the list of 
 focus --next-workspace
 ```
 
-Focuses the next workspace in the list of workspaces (as defined in the `workspaces` config). This will create the workspace if it does not already exist.
+Focuses the next workspace in the list of workspaces (as defined in the [workspace config](Config#Workspaces)). This will create the workspace if it does not already exist.
 
 ### Focus Previous Workspace
 
@@ -172,7 +172,7 @@ Focuses the next workspace in the list of workspaces (as defined in the `workspa
 focus --prev-workspace
 ```
 
-Focuses the previous workspace in the list of workspaces (as defined in the `workspaces` config). This will create the workspace if it does not already exist.
+Focuses the previous workspace in the list of workspaces (as defined in the [workspace config](Config#Workspaces)). This will create the workspace if it does not already exist.
 
 ### Focus Next active workspace on monitor
 
@@ -180,7 +180,7 @@ Focuses the previous workspace in the list of workspaces (as defined in the `wor
 focus --next-active-workspace-on-monitor
 ```
 
-Focuses the next active workspace on the current monitor. This cycles forward through the list of workspaces (as defined in the `woskspaces` config), skipping workspaces that have not been created or are not on the current monitor.
+Focuses the next active workspace on the current monitor. This cycles forward through the list of workspaces (as defined in the [workspace config](Config#Workspaces)), skipping workspaces that have not been created or are not on the current monitor.
 
 ### Focus Previous active workspace on monitor
 
@@ -188,7 +188,7 @@ Focuses the next active workspace on the current monitor. This cycles forward th
 focus --prev-active-workspace-on-monitor
 ```
 
-Focuses the previous active workspace on the current monitor. This cycles backward through the list of workspaces (as defined in the `workspaces` config), skipping workspaces that have not been created or are not on the current monitor.
+Focuses the previous active workspace on the current monitor. This cycles backward through the list of workspaces (as defined in the [workspace config](Config#Workspaces)), skipping workspaces that have not been created or are not on the current monitor.
 
 ### Focus Recent Workspace
 
@@ -252,7 +252,7 @@ move --workspace <workspace_name>
 
 Moves the target window to the workspace with the specified name. The workspace will be created on the monitor that the target is on if the workspace is not bound to a different monitor.
 
-The workspace name uses the `name` field (not the `display_name` field) in the [[Config#Workspaces|workspace config]].
+The workspace name uses the `name` field (not the `display_name` field) in the [workspace config](Config#Workspaces).
 
 ### Move to Next active workspace
 
@@ -260,7 +260,7 @@ The workspace name uses the `name` field (not the `display_name` field) in the [
 move --next-active-workspace
 ```
 
-Moves the target window to the next active workspace. This cycles forward through the list of workspaces (as defined in the [[Config#Workspaces|workspace config]]), skipping workspaces that have not been created.
+Moves the target window to the next active workspace. This cycles forward through the list of workspaces (as defined in the [workspace config](Config#Workspaces)), skipping workspaces that have not been created.
 
 ### Move to Previous active workspace
 
@@ -268,7 +268,7 @@ Moves the target window to the next active workspace. This cycles forward throug
 move --prev-active-workspace
 ```
 
-Moves the target window to the previous active workspace. This cycles backward through the list of workspaces (as defined in the [[Config#Workspaces|workspace config]]), skipping workspaces that have not been created.
+Moves the target window to the previous active workspace. This cycles backward through the list of workspaces (as defined in the [workspace config](Config#Workspaces)), skipping workspaces that have not been created.
 
 ### Move to Next Workspace
 
@@ -276,7 +276,7 @@ Moves the target window to the previous active workspace. This cycles backward t
 move --next-workspace
 ```
 
-Moves the target window to the next workspace in the list of workspaces (as defined in the [[Config#Workspaces|workspace config]]). This will create the workspace if it does not already exist.
+Moves the target window to the next workspace in the list of workspaces (as defined in the [workspace config](Config#Workspaces)). This will create the workspace if it does not already exist.
 
 ### Move to Previous Workspace
 
@@ -284,7 +284,7 @@ Moves the target window to the next workspace in the list of workspaces (as defi
 move --prev-workspace
 ```
 
-(as defined in the [[Config#Workspaces|workspace config]]). This will create the workspace if it does not already exist.
+(as defined in the [workspace config](Config#Workspaces)). This will create the workspace if it does not already exist.
 
 ### Move to Next active workspace on monitor
 
@@ -292,7 +292,7 @@ move --prev-workspace
 move --next-active-workspace-on-monitor
 ```
 
-Moves the target window to the next active workspace on the current monitor. This cycles forward through the list of workspaces (as defined in the [[Config#Workspaces|workspace config]]), skipping workspaces that have not been created or are not on the current monitor.
+Moves the target window to the next active workspace on the current monitor. This cycles forward through the list of workspaces (as defined in the [workspace config](Config#Workspaces)), skipping workspaces that have not been created or are not on the current monitor.
 
 ### Move to Previous active workspace on monitor
 
@@ -300,7 +300,7 @@ Moves the target window to the next active workspace on the current monitor. Thi
 move --prev-active-workspace-on-monitor
 ```
 
-Moves the target window to the previous active workspace on the current monitor. This cycles backward through the list of workspaces (as defined in the [[Config#Workspaces|workspace config]]), skipping workspaces that have not been created or are not on the current monitor.
+Moves the target window to the previous active workspace on the current monitor. This cycles backward through the list of workspaces (as defined in the [workspace config](Config#Workspaces)), skipping workspaces that have not been created or are not on the current monitor.
 
 ### Move to Recent Workspace
 
@@ -367,7 +367,7 @@ resize <[--width <length_value>] [--height <length_value>]>
 
 Resizes the target window by the specified width and/or height delta. A positive value increases the size, while a negative value decreases the size. If the window is tiled, this will either grow or shrink neighboring windows to accommodate the size change.
 
-To set the size absolutely, see [[#Size]].
+To set the size absolutely, see [size](Commands#size).
 
 At least one of `--width` or `--height` must be provided.
 
@@ -381,8 +381,8 @@ Sets the target window to be floating. Arguments can be given to override the de
 
 > See [[LengthValues]]
 
-- `--shown-on-top=<bool>`: Whether the window should be shown on top of other windows when it is set to floating. Defaults to the value given in the config [[Config#Floating Show on top]]
-- `--centered=<bool>`: Whether the window should be centered on the current screen when it is set to floating. Each axis can be overridden by `x-pos` and `y-pos`. Defaults to the value given in the config [[Config#Centered]]
+- `--shown-on-top=<bool>`: Whether the window should be shown on top of other windows when it is set to floating. Defaults to the value given in the [config](Config#floating-show-on-top)
+- `--centered=<bool>`: Whether the window should be centered on the current screen when it is set to floating. Each axis can be overridden by `x-pos` and `y-pos`. Defaults to the value given in the [config](Config#centered)
 - `--x-pos <int>`: The x position of the window when it is set to floating. This overrides centering on the x axis if `--centered` is true. The position is in absolute screen coordinates.
 - `--y-pos <int>`: The y position of the window when it is set to floating. This overrides centering on the y axis if `--centered` is true. The position is in absolute screen coordinates.
 - `--width <length_value>`: The width of the window when it is set to floating.
@@ -396,8 +396,8 @@ set-fullscreen [--shown-on-top=<bool>] [--maximized=<bool>]
 
 Sets the target window to be fullscreen. Arguments can be given to override the default initial fullscreen window properties.
 
-- `--shown-on-top=<bool>`: Whether the window should be shown on top of other windows when it is set to fullscreen. Defaults to the value given in the config [[Config#Fullscreen Show on top]]
-- `--maximized=<bool>`: Whether the window should be maximized instead of being fullscreen'ed normally [[Config#Maximized]]
+- `--shown-on-top=<bool>`: Whether the window should be shown on top of other windows when it is set to fullscreen. Defaults to the value given in the [config](Config#fullscreen-show-on-top)
+- `--maximized=<bool>`: Whether the window should be maximized instead of being fullscreen'ed normally. Defaluts to the value given in the [config](Config#maximized).
 
 ## Set Minimized
 
@@ -457,7 +457,7 @@ Executes the specified shell command. The command is run asynchronously, so the 
 size <[--width <length_value>] [-height <length_value>]>
 ```
 
-Sets the size of the target window to the specified width and/or height. If the window is tiled, this will either grow or shrink neighboring windows to accommodate the size change. To set the size relative to the current size, see [[#Resize]].
+Sets the size of the target window to the specified width and/or height. If the window is tiled, this will either grow or shrink neighboring windows to accommodate the size change. To set the size relative to the current size, see [resize](Commands#resize).
 
 At least one of `--width` or `--height` must be provided.
 
@@ -471,8 +471,8 @@ If the target window is floating, it will be returned to its previous state (or 
 
 Arguments can be given to override the default initial floating window properties when toggling to floating:
 
-- `shown-on-top`: Whether the window should be shown on top of other windows when it is set to floating. Defaults to the value given in the config [[Config#Floating Show on top]]
-- `centered`: Whether the window should be centered on the current screen when it is set to floating. Defaults to the value given in the config [[Config#Centered]]
+- `shown-on-top`: Whether the window should be shown on top of other windows when it is set to floating. Defaults to the value given in the [config](Config#floating-show-on-top)
+- `centered`: Whether the window should be centered on the current screen when it is set to floating. Defaults to the value given in the [config](Config#centered)
 
 ## Toggle Fullscreen
 
@@ -484,8 +484,8 @@ If the target window is fullscreen, it will be returned to its previous state (o
 
 Arguments can be given to override the default initial fullscreen window properties when toggling to fullscreen:
 
-- `shown-on-top`: Whether the window should be shown on top of other windows when it is set to fullscreen. Defaults to the value given in the config [[Config#Fullscreen Show on top]]
-- `maximized`: Whether the window should be maximized instead of being fullscreen'ed normally [[Config#Maximized]]
+- `shown-on-top`: Whether the window should be shown on top of other windows when it is set to fullscreen. Defaults to the value given in the [config](Config#fullscreen-show-on-top)
+- `maximized`: Whether the window should be maximized instead of being fullscreen'ed normally. Defaults to the value given in the [config](Config#maximized)
 
 ## Toggle Minimized
 
@@ -540,7 +540,7 @@ wm-disable-binding-mode --name <binding_mode_name>
 
 Disables the specified binding mode, if it is currently enabled.
 
-`<binding_mode_name>` is the name of the binding mode to disable, as defined in the config under [[Config#Binding modes]].
+`<binding_mode_name>` is the name of the binding mode to disable, as defined in the config under [binding modes](Config#binding-modes).
 
 ## Wm Enable Binding Mode
 
@@ -550,7 +550,7 @@ wm-enable-binding-mode --name <binding_mode_name>
 
 Enables the specified binding mode, if it is not already enabled.
 
-`<binding_mode_name>` is the name of the binding mode to enable, as defined in the config under [[Config#Binding modes]].
+`<binding_mode_name>` is the name of the binding mode to enable, as defined in the config under [binding modes](Config#binding-modes).
 
 ## Wm Exit
 
