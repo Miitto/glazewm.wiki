@@ -3,64 +3,17 @@
 
 # GlazeWM Commands
 
-<!-- TODO: This might get duplicated in the CLI docs, consider linking in future -->
+Commands in GlazeWM are executed by various items in the config, such as keybindings and startup/shutdown commands. They can also be run manually by the [command](CLI#command) command in the CLI.
 
-<hr />
-<details>
-<summary>How to read CLI templates</summary>
-A command template is used to show possible arguments, their formats, and which arguments are required vs optional.
-
-Anything in `<angle_brackets>` is a placeholder for a value you need to provide. Do not include the angle brackets when using the command. The text inside the angle brackets describes what kind of value is expected.
-
-Anything in `[square_brackets]` is optional. You can choose to include it or not. Otherwise, it is the same as a value in angle brackets.
-
-If the text in either type of brackets ends with `...`, it means you can provide multiple values of that type. For example, the `adjust-borders` template:
-
-```bash
-adjust-borders --<direction> <length_value> [--<direction> <length_value>...]
-```
-
-means that you must start with the exact text `adjust-borders`, at least one `--<direction> <length_value>` pair, and then you can optionally provide more `--<direction> <length_value>` pairs.
-
-Each `--<direction> <length_value>` pair consists of a mandatory direction flag (e.g. `--top`, `--left`, etc.) followed by a mandatory length value (e.g. `10px`, `5%`, etc.). What each of those values can be will be described in the command's documentation.
-
-</details>
-<hr />
-
-Commands in GlazeWM are executed by various items in the config, such as keybindings and startup/shutdown commands. They can also be run manually by passing the `command` (can be shortened to `c`) argument to the GlazeWM binary:
-
-```bash
-glazewm command <command_name> [args...]
-```
-
-When using commands via the shell, you can optionally pass in an `id` parameter to specify which container to run the command on. If no `id` is provided, the command will run on the currently focused container. Container IDs will be returned from most commands, or can be queried using the `query` CLI argument.
-
-```bash
-glazewm command --id <container_id> <command_name> [args...]
-```
-
-When using a command in the config, you omit the `glazewm command` part and just use the command name and its arguments, e.g.:
-
-```bash
-general:
-  startup_commands:
-    - <command_name> [args...]
-```
+> I recommend reading through [how to read CLI templates](CLI#how-to-read-cli-templates) if you are unfamiliar with the syntax used in the command templates.
 
 References to "the target" throughout this page will refer to the focused window unless overridden by the `id` parameter from a CLI command. A reference to "target window" states that the command must target a window specifically, or an error will be returned.
 
 ## Adjust Borders
 
 ```bash
-adjust-borders --<direction> <length_value> [--<direction> <length_value>...]
+adjust-borders <--<left, right, top, bottom> <length_value>...>
 ```
-
-Where `<direction>` can be:
-
-- `top`
-- `bottom`
-- `left`
-- `right`
 
 > Also see [[LengthValues]]
 
@@ -87,15 +40,8 @@ Only one focus target can be specified at a time. Where `<focus_target>` can be:
 ### Focus Direction
 
 ```bash
-focus --direction <direction>
+focus --direction <left, right, up, down>
 ```
-
-Where `<direction>` can be:
-
-- `left`
-- `right`
-- `up`
-- `down`
 
 Moves focus one window in the specified direction, relative to the target.
 
@@ -110,15 +56,8 @@ Focuses the container with the specified ID.
 ### Focus Workspace In Direction
 
 ```bash
-focus --workspace-in-direction <direction>
+focus --workspace-in-direction <left, right, up, down>
 ```
-
-Where `<direction>` can be:
-
-- `left`
-- `right`
-- `up`
-- `down`
 
 Focuses the workspace in the specified direction, relative to the target. Can also be thought of as focusing the monitor in the specified direction.
 
@@ -217,30 +156,16 @@ Only one move target can be specified at a time. Where `<move_target>` can be:
 ### Move in Direction
 
 ```bash
-move --direction <direction>
+move --direction <left, right, up, down>
 ```
-
-Where `<direction>` can be:
-
-- `left`
-- `right`
-- `up`
-- `down`
 
 Moves the target window one place in the specified direction relative to the target. This can cause the window to move to a workspace on a different monitor if the window is moved off the edge of the current monitor.
 
 ### Move to Workspace In Direction
 
 ```bash
-move --workspace-in-direction <direction>
+move --workspace-in-direction <left, right, up, down>
 ```
-
-Where `<direction>` can be:
-
-- `left`
-- `right`
-- `up`
-- `down`
 
 Moves the target window to the workspace in the specified direction, relative to the target.
 
@@ -313,15 +238,8 @@ Moves the target window to the most recently focused workspace that is not the c
 ## Move Workspace
 
 ```bash
-move-workspace --direction <direction>
+move-workspace --direction <left, right, up, down>
 ```
-
-Where `<direction>` can be:
-
-- `left`
-- `right`
-- `up`
-- `down`
 
 Moves the target workspace to the monitor in the specified direction, relative to the target.
 
@@ -348,7 +266,7 @@ Centers the target window on the target's current screen.
 ### X-Y Position
 
 ```bash
-position [--x <x_position>] [--y <y_position>]
+position <[--x <x_position>] [--y <y_position>]>
 ```
 
 Where `<x_position>` and `<y_position>` are absolute coordinates within screen space. In a multi-monitor setup, the monitors create a rectangular space where the top-left corner of the top-left most monitor is `0,0`.
@@ -418,20 +336,15 @@ Sets the target window to be tiled.
 ## Set Titlebar Visibility
 
 ```bash
-set-titlebar-visibility --visibility <visibility>
+set-titlebar-visibility --visibility <shown, hidden>
 ```
-
-Where `<visibility>` can be:
-
-- `shown`: Show the titlebar
-- `hidden`: Hide the titlebar
 
 Sets the titlebar visibility of the target window.
 
 ## Set Transparency
 
 ```bash
-set-transparency <[--opacity <float>] [--opacity-delta <float>]>
+set-transparency <--opacity <float>, --opacity-delta <float>>
 ```
 
 Sets the transparency of the target window. One and only one of the two arguments must be provided.
@@ -454,7 +367,7 @@ Executes the specified shell command. The command is run asynchronously, so the 
 ## Size
 
 ```bash
-size <[--width <length_value>] [-height <length_value>]>
+size <[--width <length_value>] [--height <length_value>]>
 ```
 
 Sets the size of the target window to the specified width and/or height. If the window is tiled, this will either grow or shrink neighboring windows to accommodate the size change. To set the size relative to the current size, see [resize](Commands#resize).
@@ -514,13 +427,8 @@ Toggles the tiling direction between horizontal and vertical.
 ## Set Tiling Direction
 
 ```bash
-set-tiling-direction --tiling-direction <direction>
+set-tiling-direction --tiling-direction <horizontal, vertical>
 ```
-
-Where `<direction>` can be:
-
-- `horizontal`
-- `vertical`
 
 Sets the tiling direction.
 
