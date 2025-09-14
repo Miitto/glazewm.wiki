@@ -748,7 +748,9 @@ Overrides the default behavior of running the command on the currently focused c
 
 <!-- TODO: This is probably still a little confusing -->
 
-Note the difference between a CLI command and a WM command. The CLI commands are listed in this documentation and are the first none hyphenated argument passed to the `glazewm` binary (such as `command` in `glazewm command`. The WM commands are listed on their own [page](Commands), and are what is used as the `<wm_command>` argument in the `glazewm command` CLI command. WM commands are also expected anywhere the configuration file accepts a command.
+Note the difference between a CLI command and a WM command. The CLI commands are listed in this documentation and are the first none hyphenated argument passed to the `glazewm` binary (such as `command` in `glazewm command`.
+
+The WM commands are listed on their own [page](Commands), and are what is used as the `<wm_command>` argument in the `glazewm command` CLI command. WM commands are also expected anywhere the configuration file accepts a command.
 
 ## Subscribe to events
 
