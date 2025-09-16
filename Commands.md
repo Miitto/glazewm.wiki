@@ -269,9 +269,9 @@ Centers the target window on the target's current screen.
 position <[--x <x_position>] [--y <y_position>]>
 ```
 
-Where `<x_position>` and `<y_position>` are absolute coordinates within screen space. In a multi-monitor setup, the monitors create a rectangular space where the top-left corner of the top-left most monitor is `0,0`.
+Where `<x_position>` and `<y_position>` are absolute coordinates within screen space. In a multi-monitor setup, the monitors create a rectangular space where the top-left corner of the main monitor is `0,0`.
 
-In a scenario where there are two `1920x1080` monitors side-by-side, the left monitor's top-left corner is `0,0` and the right monitor's top-left corner is `1920,0`.
+In a scenario where there are two `1920x1080` monitors side-by-side, if the left monitor is the main monitor then the left monitor's top-left corner is `0,0` and the right monitor's top-left corner is `1920,0`. If the right monitor is the main monitor, then the left monitor's top-left corner is `-1920,0` and the right monitor's top-left corner is `0,0`.
 
 This command can be used to position a window at a location that is not on either monitor. A quick way to recover the window is to use the `position --centered` command.
 
