@@ -333,10 +333,10 @@ set-tiling
 
 Sets the target window to be tiled.
 
-## Set Titlebar Visibility
+## Set TitleBar Visibility
 
 ```bash
-set-titlebar-visibility --visibility <shown, hidden>
+set-title-bar-visibility <shown, hidden>
 ```
 
 Sets the titlebar visibility of the target window.
