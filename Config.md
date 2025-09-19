@@ -444,7 +444,7 @@ The available match types are:
 
 ### On
 
-`on` can be used to specify on which event(s) the rule should be triggered. If multiple events are specified, then the rule will be triggered on any of them. This defaults to `["managed", "title_changed"]`.
+`on` can be used to specify on which event(s) the rule should be triggered. If multiple events are specified, then the rule will be triggered on any of them. This defaults to `["manage", "title_change"]`.
 
 <!-- TODO: Check what case the events are actually in -->
 
